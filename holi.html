@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Holi 🌈</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
+body{
+background:linear-gradient(135deg,#ff0080,#ffbf00,#00f2ff,#39ff14);
+background-size:400% 400%;
+animation:gradient 12s ease infinite;
+color:white;
+overflow-x:hidden;
+}
+@keyframes gradient{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+nav{
+position:fixed;
+top:0;width:100%;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+padding:15px;
+text-align:center;
+z-index:1000;
+}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:600;}
+nav a:hover{color:#ffea00;}
+
+section{
+min-height:100vh;
+padding:120px 20px 60px 20px;
+display:flex;
+flex-direction:column;
+align-items:center;
+text-align:center;
+}
+
+h1{
+font-size:3.5rem;
+font-weight:800;
+margin-bottom:20px;
+background:linear-gradient(90deg,#fff,#ffea00,#fff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:20px;
+max-width:900px;
+margin:20px;
+box-shadow:0 10px 40px rgba(0,0,0,0.3);
+line-height:1.8;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+width:90%;
+max-width:1100px;
+}
+
+.small-card{
+background:rgba(255,255,255,0.2);
+padding:25px;
+border-radius:15px;
+transition:0.3s;
+}
+.small-card:hover{
+transform:scale(1.05);
+background:rgba(255,255,255,0.3);
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff0080;
+font-weight:bold;
+cursor:pointer;
+margin-top:20px;
+transition:0.3s;
+}
+button:hover{transform:scale(1.1);}
+
+input{
+padding:10px;
+border-radius:20px;
+border:none;
+outline:none;
+margin-top:10px;
+text-align:center;
+}
+
+.hidden{display:none;}
+
+footer{
+background:rgba(0,0,0,0.4);
+padding:40px;
+text-align:center;
+}
+
+.signature{
+font-weight:700;
+animation:glow 2s infinite alternate;
+}
+@keyframes glow{
+from{text-shadow:0 0 5px white;}
+to{text-shadow:0 0 20px yellow;}
+}
+
+/* Confetti */
+.confetti{
+position:fixed;
+width:10px;height:10px;
+top:0;
+animation:fall 3s linear forwards;
+}
+@keyframes fall{
+to{transform:translateY(100vh) rotate(360deg);opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#holi">About Holi</a>
+<a href="#friends">Friendship</a>
+<a href="#wishes">Wishes</a>
+<a href="#quotes">Quotes</a>
+<a href="#faq">FAQ</a>
+<a href="#secret">Secret</a>
+</nav>
+
+<section id="home">
+<h1>Happy Holi Mere Dosto! 🌈✨</h1>
+<p style="max-width:700px;">
+Holi sirf ek festival nahi, ek emotion hai.  
+Yeh din hume yaad dilata hai ki zindagi me kitne bhi colors aaye,  
+dosti aur pyaar sabse important hai ❤️
+</p>
+<button onclick="throwColors()">Throw Colors 🎉</button>
+</section>
+
+<section id="holi">
+<div class="card">
+<h2>🌸 Holi Ki Kahani</h2>
+<p>
+Holi ka festival burai par achchai ki jeet ka symbol hai.  
+Yeh hume sikhata hai ki negativity ko jalakar positivity ko apnana chahiye.  
+Har rang apni ek kahani batata hai — red pyaar ka, green growth ka,  
+yellow happiness ka, aur blue peace ka.
+</p>
+<p>
+Is din log apne differences bhool kar ek dusre ko rang lagate hain  
+aur kehte hain — "Bura na mano Holi hai!" 😄
+</p>
+</div>
+</section>
+
+<section id="friends">
+<div class="card">
+<h2>😎 Dosti Ki Journey</h2>
+<p>
+School ki masti se lekar life ke serious moments tak,  
+tum sab mere saath khade rahe.  
+Har problem me support, har success me celebration —  
+yeh hoti hai asli dosti.
+</p>
+<p>
+Chahe kitni bhi dooriyan aaye,  
+hamari friendship ka color kabhi fade nahi hoga ❤️🌈
+</p>
+</div>
+</section>
+
+<section id="wishes">
+<h2>🌈 Special Holi Wishes</h2>
+<div class="grid">
+<div class="small-card">
+May your life always be filled with vibrant colors of happiness and success.
+</div>
+<div class="small-card">
+May every challenge turn into an opportunity and every dream come true.
+</div>
+<div class="small-card">
+May our friendship grow stronger with every passing year.
+</div>
+<div class="small-card">
+May laughter, love and positivity stay forever in your life.
+</div>
+<div class="small-card">
+May this Holi remove all negativity and fill your heart with joy.
+</div>
+<div class="small-card">
+May success and peace follow you wherever you go.
+</div>
+</div>
+</section>
+
+<section id="quotes">
+<div class="card">
+<h2>💬 Friendship Quotes</h2>
+<p>"True friends are like colors — they make life beautiful."</p>
+<p>"Rang badalte hain, par dosti nahi ❤️"</p>
+<p>"Life is better when you have crazy friends."</p>
+<p>"Dosti ek aisa rishta hai jo kabhi fade nahi hota."</p>
+</div>
+</section>
+
+<section id="faq">
+<div class="card">
+<h2>❓ Frequently Asked Questions</h2>
+<p><strong>Why do we celebrate Holi?</strong><br>
+To celebrate the victory of good over evil and spread happiness.</p>
+<br>
+<p><strong>What makes Holi special?</strong><br>
+It brings people together and strengthens bonds.</p>
+<br>
+<p><strong>Why is friendship important?</strong><br>
+Because life without friends is like Holi without colors 🌈</p>
+</div>
+</section>
+
+<section id="secret">
+<div class="card">
+<h2>🔐 Unlock Secret 🎁</h2>
+<input type="password" id="password" placeholder="Enter Password">
+<br>
+<button onclick="checkPassword()">Unlock</button>
+<p id="secretMessage" class="hidden">
+Tum log sirf dost nahi, meri life ka sabse colorful part ho ❤️🌈  
+Forever Together — friendsforever 💫
+</p>
+<p id="error"></p>
+</div>
+</section>
+
+<footer>
+<h3>Made with ❤️ by <span class="signature">Harsh</span></h3>
+<p>Wishing you a colorful and joyful Holi celebration! 🌈✨</p>
+<p>© 2026 Holi Celebration Website</p>
+</footer>
+
+<script>
+function throwColors(){
+for(let i=0;i<100;i++){
+let c=document.createElement("div");
+c.classList.add("confetti");
+c.style.left=Math.random()*100+"vw";
+c.style.backgroundColor=
+["#ff0080","#00f2ff","#ffbf00","#39ff14","#ff4ecd"][Math.floor(Math.random()*5)];
+document.body.appendChild(c);
+setTimeout(()=>c.remove(),3000);
+}
+}
+
+function checkPassword(){
+let pass=document.getElementById("password").value;
+let secret=document.getElementById("secretMessage");
+let error=document.getElementById("error");
+
+if(pass==="friendsforever"){
+secret.classList.remove("hidden");
+error.innerHTML="";
+throwColors();
+}else{
+error.innerHTML="Arre yaar! Galat password 😜 Try again!";
+}
+}
+</script>
+
+</body>
+</html>
